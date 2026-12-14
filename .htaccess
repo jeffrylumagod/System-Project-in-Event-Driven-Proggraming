@@ -1,0 +1,7 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_URI} ^(.*)/dashboard\.php$
+  RewriteRule ^dashboard\.php$ %{REQUEST_SCHEME}://%{HTTP_HOST}%1/app/index.php [R=302,L]
+</IfModule>
